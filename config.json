@@ -1,0 +1,34 @@
+{
+    "token": "token",
+    "proxy": false,
+    "nuke": {
+        "guild_name": "Nuked by Shade444",
+        "channels_name": [
+            "nuked-by-shade444",
+            "shade444-runs-cord",
+            "shade-was-here",
+            "destroyed-by-shade",
+            "shade444-owns-you",
+            "rip-by-shade444",
+            "hacked-by-shade",
+            "shade-team"
+        ],
+        "roles_name": [
+            "Nuked by Shade444",
+            "Shade444 owns u",
+            "Shade444 runs u",
+            "Destroyed by Shade",
+            "Shade Team",
+            "Shade444 was here"
+        ],
+        "messages_content": [
+            "@everyone Nuked by Shade444!",
+            "@everyone https://discord.gg/mG4wkzXzVZ",
+            "@everyone https://discord.gg/mG4wkzXzVZ",
+            "@everyone Server destroyed by Shade444",
+            "@everyone https://www.youtube.com/@Shadeclient",
+            "@everyone https://www.youtube.com/@Shadeclient",
+            "@everyone https://www.youtube.com/@Shadeclient"
+        ]
+    }
+}
